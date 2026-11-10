@@ -1,0 +1,11 @@
+# Unedited source drafts (Word). They still contain the role-play framing, unrelated
+# code, and unsigned documents carrying real officials' names, so they are kept out
+# of the public repository. Delete the next line if you decide to publish them.
+docs/originals/
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.swp
+~$*
+.claude/
