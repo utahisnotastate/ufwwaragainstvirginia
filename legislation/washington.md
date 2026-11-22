@@ -1,6 +1,8 @@
 # Washington: UHI Foundations Package
 
 > **Status: unofficial public draft.** This is model legislation and supporting analysis prepared by open-source contributors. It has **not** been reviewed, endorsed, issued, or certified by any official, agency, or legislative office named below, and it is not legal advice. Statutory citations, fiscal claims, and procedural details must be independently verified before filing. Known problems are tracked in [ISSUES.md](../ISSUES.md); corrections are welcome via pull request (see [CONTRIBUTING.md](../CONTRIBUTING.md)).
+>
+> **Legacy package.** This three-bill draft is from the project's first release and is no longer its plan. The current plan, a state dividend fund starting in Virginia, is in [ROADMAP.md](../ROADMAP.md).
 
 ## 1. Legal and Institutional Context
 

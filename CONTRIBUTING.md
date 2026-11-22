@@ -4,11 +4,12 @@ Corrections are the point of this repository. A one-line fix with a good source 
 
 ## What to work on
 
-1. Open [ISSUES.md](ISSUES.md) for problems that affect every jurisdiction.
-2. Open `issues/<jurisdiction>.md` for the jurisdiction you know. Each open issue there already has a
-   suggested pull request.
-3. Connecticut and Kansas have no draft. To add one, copy the structure of a neighboring state's file and
-   rebuild every citation from that state's own code. Do not carry citations over.
+1. Start with [ROADMAP.md](ROADMAP.md). The open legal questions and the unsourced figures in it are the
+   highest-value work.
+2. For the legacy three-bill drafts, open [ISSUES.md](ISSUES.md) for problems that affect every
+   jurisdiction, and `issues/<jurisdiction>.md` for the one you know. Each open issue there already has a
+   suggested pull request. These are accepted but are no longer the priority.
+3. New legacy drafts (Connecticut and Kansas have none) are not needed.
 
 ## Rules for a pull request
 

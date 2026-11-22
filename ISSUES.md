@@ -10,6 +10,11 @@ Because all 54 drafts descend from one machine-written template, their mistakes 
 assumption in one file is usually wrong in fifty. Fixing an issue below generally means a pull request per
 jurisdiction, or one model-language pull request that others then adapt.
 
+> **Status, 2026-11-22: this is now the legacy package.** The project's plan is in [ROADMAP.md](ROADMAP.md):
+> a state dividend fund, Virginia first. The issues below remain accurate as a record of what is wrong with
+> the three-bill drafts, but they will not be repaired jurisdiction by jurisdiction. Fix one if you intend to
+> reuse that draft; otherwise put effort into the roadmap.
+
 ## Package-wide
 
 ### P-1. The fiscal analyses assert "\$0.00" without evidence

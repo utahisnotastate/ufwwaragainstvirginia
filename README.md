@@ -10,7 +10,22 @@ tokens, a law degree, a free evening, or first-hand knowledge of how a state age
 check, and pass legislation better than the credentialed establishment does. Every file here is a starting
 position. Beat it.
 
-## What is in the package
+## Where this is going
+
+The aim is Universal High Income: **a state-owned permanent fund that pays every resident an equal annual
+dividend**, starting small and growing with the fund. Virginia goes first.
+
+Honest numbers: Virginia's new data-centre electricity tax, capped at \$600 million a year, works out to
+about \$68 per resident. A \$1,000 dividend would need about \$8.9 billion a year. The first rung is small.
+It is also real, and nothing in the first release of this repository paid anyone anything.
+
+**[ROADMAP.md](ROADMAP.md) is the plan.** It sets out the phases, the open legal questions, and what would
+show the plan is failing. The Virginia dividend act has not been drafted yet; that is the next piece of work.
+
+## The legacy package
+
+The first release contained the three-bill package below for 54 jurisdictions. It is kept, with its
+validation notes, because the checking is useful and some pieces may be reused. It is no longer the plan.
 
 Each jurisdiction gets the same three-bill package, adapted to its own code and constitution. The bills are
 deliberately small, cheap, and hard to object to:
@@ -26,18 +41,18 @@ fiscal analysis, a draft companion executive order, and committee-routing notes.
 
 ### Why it is called "UHI"
 
-UHI stands for Universal High Income. **Nothing in this package creates an income program.** The three bills
-are groundwork: faster administration, cheaper preventive care, and public computing capacity in public hands.
-The argument for calling them UHI foundations is that an economy able to support a high universal income needs
-those things first. If you disagree with that framing, the bills still stand or fall on their own.
+UHI stands for Universal High Income. **Nothing in this legacy package creates an income program.** The three
+bills were framed as groundwork: faster administration, cheaper preventive care, and public computing capacity
+in public hands. Validation showed that much of that groundwork already exists in state law. The roadmap
+therefore starts from the income itself.
 
 ## Coverage
 
 54 of 56 jurisdictions: 48 states, the District of Columbia, and all five territories (American Samoa, Guam,
 the Northern Mariana Islands, Puerto Rico, and the U.S. Virgin Islands).
 
-**Connecticut and Kansas have no draft yet.** Writing either one is the most useful first contribution
-available.
+Connecticut and Kansas have no legacy draft. Under the roadmap they do not need one: the most useful
+contributions now are to the Virginia dividend act and its fiscal model.
 
 ## How far to trust this
 
@@ -62,18 +77,19 @@ This is not legal advice. A bill is ready to file when a legislator's own drafti
 
 ## How to help: tokens or brains
 
-**If you have tokens.** Point a model at one file in [`legislation/`](legislation/) and its notes in
-[`issues/`](issues/). Ask it to resolve one open issue against the state's official code website, and make it
-show the source. Check the source yourself, then open a pull request. One issue per pull request.
+**If you have tokens.** Take one row from the "Open legal questions" table in [ROADMAP.md](ROADMAP.md), or
+one unsourced figure in it. Have a model research it against official sources and show them. Open the sources
+yourself, then send a pull request. One question per pull request.
 
-**If you have brains.** Pick your own state. You know which agency was renamed last year, which committee
-actually hears these bills, and which existing statute already does half of what the draft proposes. Fix that.
-Practitioners (legislative drafters, agency counsel, clinic administrators, surplus-property officers) are
-worth more here than any amount of compute.
+**If you have brains.** The roadmap needs people who know Virginia: state finance, the budget process,
+benefits administration, legislative drafting. Tell us where the plan is wrong. If you know another state
+well, say what its revenue source for a dividend fund would be.
 
-**If you have a legislator.** Take the file for your state and its issues list to their office. Ask what would
-have to change for them to request a draft from legislative counsel. Report back in a GitHub issue so the next
-person starts further along.
+**If you have a legislator.** Wait for the Virginia draft to pass outside review (Phase 3 of the roadmap).
+Until then, the useful question for a legislator's office is what they would need to see before reading it.
+
+Fixes to the legacy drafts are still accepted, one issue per pull request, using the notes in
+[`issues/`](issues/).
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for the rules on sources and pull requests.
 
@@ -81,6 +97,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the rules on sources and pull request
 
 ```text
 README.md            this file
+ROADMAP.md           the plan: a Virginia dividend fund first, then other states
 ISSUES.md            cross-cutting problems, suggested pull requests, index of per-jurisdiction notes
 CONTRIBUTING.md      how to submit corrections
 legislation/         one Markdown file per jurisdiction
