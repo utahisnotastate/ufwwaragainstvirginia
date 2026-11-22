@@ -22,7 +22,7 @@ So the plan now starts from the income itself.
 
 **A state-owned permanent fund that pays every resident an equal annual dividend, starting small and growing
 with the fund.** The model is the Alaska Permanent Fund, which paid \$1,200 per resident in 2026 from a fund
-of roughly \$83-87 billion (sources differ on the current value).
+worth \$88.0 billion on September 30, 2026 (unaudited).
 
 "High income" is the destination, not the first bill. The figure sometimes attached to UHI, \$250,000 per
 person per year, is about 2.8 times total U.S. output per person (\$89,977 in 2025). No state law can pay
@@ -35,12 +35,17 @@ Virginia has no oil royalties. Its realistic revenue source is the data-centre i
 | Source | Annual amount | Per resident (8,880,107 people) | Status |
 | --- | ---: | ---: | --- |
 | Data-centre electricity consumption tax | capped at \$600 million | about \$68 | Enacted in the 2026 budget; expires June 30, 2028 |
-| Data-centre sales and use tax exemption | about \$1.6-1.9 billion forgone (estimates differ) | about \$180-220 | Exemption preserved in 2026; under legislative study |
+| Data-centre sales and use tax exemption | \$1.94 billion in FY2025 including local add-ons (press reports give \$1.6 billion) | up to about \$219 | Exemption preserved in 2026; recommendations due December 15, 2026 |
 | A \$1,000 dividend, for scale | \$8.9 billion needed | \$1,000 | Would need a fund of roughly \$178 billion at a 5% annual draw |
 
-These are arithmetic on published figures, not forecasts. A first Virginia dividend funded this way would be
-in the tens or low hundreds of dollars per person. That is small. It is also real, universal, and the start
-of a fund that compounds.
+These are arithmetic on published figures, not forecasts. Under the working draft's formula, which keeps half
+of each year's revenue in the fund, the electricity tax alone pays **about \$43 a person at first and about
+\$75 after twenty years** ([fiscal model](virginia-dividend/fiscal-model.md)). That is small. It is also
+real, universal, and the start of a fund that compounds.
+
+Two costs belong next to that number. The \$600 million a year currently supports the general fund, so
+dedicating it leaves a gap the General Assembly would have to fill. And the tax is budget language that
+applies to this biennium only; it has to be re-enacted to exist after June 30, 2028.
 
 ## Phases
 
@@ -53,11 +58,15 @@ of a fund that compounds.
 
 ### Phase 2: the Virginia dividend act (target: 2027 regular session)
 
+**Status: first working draft published 2026-11-22 in [`virginia-dividend/`](virginia-dividend/).** It has
+not been reviewed by a lawyer. The list below is the original specification.
+
 A single bill, drafted against the Code of Virginia from scratch, that:
 
 1. Creates the fund and a board to run it, separating investment direction from administration (Virginia's
    directed-trust statutes are a possible governance model).
-2. Dedicates the data-centre electricity consumption tax to the fund and removes its 2028 expiry.
+2. Dedicates the data-centre electricity consumption tax to the fund and continues it past 2028. The draft
+   can only request this: the tax is in the Appropriation Act (Item 3-5.24), not the Code.
 3. Pays an equal dividend to every resident. **Equal is a legal requirement, not a preference:** the U.S.
    Supreme Court struck down Alaska's attempt to scale dividends by years of residency in *Zobel v. Williams*
    (1982).

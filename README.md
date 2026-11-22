@@ -15,12 +15,14 @@ position. Beat it.
 The aim is Universal High Income: **a state-owned permanent fund that pays every resident an equal annual
 dividend**, starting small and growing with the fund. Virginia goes first.
 
-Honest numbers: Virginia's new data-centre electricity tax, capped at \$600 million a year, works out to
-about \$68 per resident. A \$1,000 dividend would need about \$8.9 billion a year. The first rung is small.
-It is also real, and nothing in the first release of this repository paid anyone anything.
+Honest numbers: funded by Virginia's data-centre electricity tax alone, the working draft pays about \$43 a
+person at first and about \$75 after twenty years, and it takes \$600 million a year out of the general
+fund. A \$1,000 dividend would need about \$8.9 billion a year. The first rung is small. It is also real,
+and nothing in the first release of this repository paid anyone anything.
 
 **[ROADMAP.md](ROADMAP.md) is the plan.** It sets out the phases, the open legal questions, and what would
-show the plan is failing. The Virginia dividend act has not been drafted yet; that is the next piece of work.
+show the plan is failing. A first working draft of the Virginia act, with its fiscal model and a list of what
+is still unresolved, is in [`virginia-dividend/`](virginia-dividend/). No lawyer has reviewed it yet.
 
 ## The legacy package
 
@@ -98,6 +100,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the rules on sources and pull request
 ```text
 README.md            this file
 ROADMAP.md           the plan: a Virginia dividend fund first, then other states
+virginia-dividend/   working draft of the Virginia act, fiscal model, and checks
 ISSUES.md            cross-cutting problems, suggested pull requests, index of per-jurisdiction notes
 CONTRIBUTING.md      how to submit corrections
 legislation/         one Markdown file per jurisdiction
