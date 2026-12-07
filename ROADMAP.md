@@ -1,6 +1,6 @@
 # Roadmap: from groundwork to an actual income
 
-Last revised 2026-11-22. This file replaces the three-bill "foundations" package as the project's plan. It is a
+Last revised 2026-12-07. This file replaces the three-bill "foundations" package as the project's plan. It is a
 plan, not a result: nothing below has been drafted as legislation yet, and nothing has been reviewed by a
 lawyer.
 
@@ -47,6 +47,34 @@ Two costs belong next to that number. The \$600 million a year currently support
 dedicating it leaves a gap the General Assembly would have to fill. And the tax is budget language that
 applies to this biennium only; it has to be re-enacted to exist after June 30, 2028.
 
+### What the fund costs residents in the short run
+
+Passing the whole tax through each year would pay about \$77 a person immediately. The working draft keeps
+half to build a fund, so it starts at \$43 and does not catch up for roughly twenty years. The fund's
+advantage is that it keeps paying after the tax ends; a pass-through stops. The project should argue for the
+fund on that ground and not pretend it pays more sooner.
+
+### The 2027 session: someone else wants the same money
+
+As of 2026-12-07:
+
+- **A competing use.** On December 1, 2026, Delegate Mitchell Cornett announced a bill to return the
+  electricity tax's proceeds to residential customers as bill credits run by the State Corporation
+  Commission, about \$160 a household a year by his estimate, with a Senate companion expected. The text has
+  not been released.
+- **The budget's claim.** The Senate Majority Leader has said the revenue is already committed in the budget
+  and that the bill is unlikely to pass. The same objection applies to this project's draft.
+- **A pending report.** The Joint Subcommittee on Tax Policy's recommendations on data-centre taxation are
+  due December 15, 2026.
+- **The calendar.** The session convenes January 13, 2027. The working draft has not had outside review, so
+  it is not ready for that session, and the roadmap does not pretend otherwise.
+
+What this means for the plan: the idea of sending data-centre revenue to residents now has a sponsor, which
+this project did not have to create. The realistic near-term contribution is analysis that legislators on
+either side can use, starting with the side-by-side comparison in
+[virginia-dividend/fiscal-model.md](virginia-dividend/fiscal-model.md), and a fund design that could be
+attached to a bill-credit programme later (credits now, a fund share once the revenue is secure).
+
 ## Phases
 
 ### Phase 1: reframe (this release)
@@ -58,8 +86,10 @@ applies to this biennium only; it has to be re-enacted to exist after June 30, 2
 
 ### Phase 2: the Virginia dividend act (target: 2027 regular session)
 
-**Status: first working draft published 2026-11-22 in [`virginia-dividend/`](virginia-dividend/).** It has
-not been reviewed by a lawyer. The list below is the original specification.
+**Status: working draft published 2026-11-22 and revised 2026-12-07 in
+[`virginia-dividend/`](virginia-dividend/).** It now includes a tested fiscal model, a stress test, and a
+record of design proposals considered. It has not been reviewed by a lawyer and will not be ready for the
+2027 session. The list below is the original specification.
 
 A single bill, drafted against the Code of Virginia from scratch, that:
 
@@ -128,6 +158,10 @@ Borrowed from the working papers that prompted this revision, and applied to eve
 - **Keep enacted law apart from proposals,** and keep a dated list of open questions on each page.
 - **Use a federal / Virginia / in-practice table** wherever state law departs from the national rule.
 - **State in advance what would show the plan is failing,** and check it at each phase.
+- **Make rules executable where they are arithmetic.** The fiscal model's rules are unit-tested against the
+  bill. Legal judgments are not pretended to be testable.
+- **Record what was rejected.** Design proposals that were considered and not adopted are written down with
+  reasons ([design notes](virginia-dividend/design-notes.md)).
 - **Public data first.** The revenue figures are published by the legislature's audit commission and money
   committees. Records requests are a fallback, kept narrow, dated and factual.
 

@@ -69,3 +69,29 @@ contributor's analysis, not a legal opinion.
   for Medicaid). Neither has been read for this draft.
 - A Virginia drafter's view on whether an independent authority in Chapter 22 is the right vehicle, as
   against a fund administered by the Department of the Treasury.
+
+## Rules that are now machine-checked
+
+Added 2026-12-07. Each row is a rule from the bill and the test in
+[`test_fiscal_model.py`](test_fiscal_model.py) that fails if the model breaks it. Run
+`python -m unittest test_fiscal_model -v`. These test the model's arithmetic against the bill's rules. They do
+not test whether the bill is lawful or whether its inputs are right.
+
+| Rule | Bill section | Test |
+| --- | --- | --- |
+| Money in, plus earnings, minus payouts, equals what is left | § 2.2-2383 | `test_fund_balance_reconciles_from_first_principles` |
+| The fund never goes negative and never pays out more than it holds; no borrowing | §§ 2.2-2382(B), 2.2-2384(E) | `test_fund_never_goes_negative_and_payout_never_exceeds_fund` |
+| Nothing is paid before the fund has a completed year | § 2.2-2384; Enactment 7 | `test_nothing_is_paid_before_the_fund_has_a_completed_year` |
+| Distributable amount is 5% of average market value plus half of last year's revenue | § 2.2-2384(A) | `test_formula_matches_the_statute_by_hand` |
+| A young fund averages every completed year | § 2.2-2384(A)(1) | `test_young_fund_averages_every_completed_year` |
+| A mature fund uses the first five of the last six years | § 2.2-2384(A)(1) | `test_mature_fund_uses_first_five_of_last_six_years` |
+| Every recipient gets the same amount | §§ 2.2-2385(C), 2.2-2386(B) | `test_every_recipient_gets_the_same_amount` |
+| The hold-harmless reserve is at most 3% of the payout | § 2.2-2387(C) | `test_reserve_never_exceeds_three_percent` |
+| Dividends plus reserve equal the payout | § 2.2-2386(B) | `test_dividends_plus_reserve_equal_the_payout` |
+| No revenue means no dividend | § 2.2-2384 | `test_no_revenue_means_no_dividend_ever` |
+| The dividend continues, reduced, if the tax expires | Behaviour, not a rule | `test_dividend_survives_the_tax_expiring_but_falls_sharply` |
+| Five-year averaging damps a market fall | Behaviour, not a rule | `test_five_year_averaging_damps_a_market_fall` |
+
+Not machine-checked, because the model does not represent them: eligibility, application deadlines, the
+contingency for late approvals, the caps on administrative and manager fees, and recovery of wrongful
+payments.

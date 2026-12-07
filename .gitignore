@@ -9,3 +9,7 @@ Thumbs.db
 *.swp
 ~$*
 .claude/
+
+# Python
+__pycache__/
+*.pyc

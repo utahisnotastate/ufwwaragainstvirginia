@@ -17,12 +17,26 @@ dividend**, starting small and growing with the fund. Virginia goes first.
 
 Honest numbers: funded by Virginia's data-centre electricity tax alone, the working draft pays about \$43 a
 person at first and about \$75 after twenty years, and it takes \$600 million a year out of the general
-fund. A \$1,000 dividend would need about \$8.9 billion a year. The first rung is small. It is also real,
-and nothing in the first release of this repository paid anyone anything.
+fund. For about twenty years that is less than simply passing the tax through to residents would pay; what
+the fund buys is a payment that outlasts the tax. A \$1,000 dividend would need about \$8.9 billion a year.
+The first rung is small. It is also real, and nothing in the first release of this repository paid anyone
+anything.
+
+A bill announced for Virginia's 2027 session would return the same tax revenue to households as
+electricity-bill credits. The [fiscal analysis](virginia-dividend/fiscal-model.md) compares the two side by
+side.
 
 **[ROADMAP.md](ROADMAP.md) is the plan.** It sets out the phases, the open legal questions, and what would
-show the plan is failing. A first working draft of the Virginia act, with its fiscal model and a list of what
-is still unresolved, is in [`virginia-dividend/`](virginia-dividend/). No lawyer has reviewed it yet.
+show the plan is failing. A working draft of the Virginia act is in
+[`virginia-dividend/`](virginia-dividend/), with a fiscal model you can run, tests that check the model
+against the bill's rules, a stress test, and a list of what is still unresolved. No lawyer has reviewed it
+yet.
+
+```bash
+cd virginia-dividend
+python fiscal_model.py                      # prints every table in the fiscal analysis
+python -m unittest test_fiscal_model -v     # 17 checks; standard library only
+```
 
 ## The legacy package
 
@@ -100,7 +114,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the rules on sources and pull request
 ```text
 README.md            this file
 ROADMAP.md           the plan: a Virginia dividend fund first, then other states
-virginia-dividend/   working draft of the Virginia act, fiscal model, and checks
+virginia-dividend/   working draft of the Virginia act, fiscal model, tests, and design notes
 ISSUES.md            cross-cutting problems, suggested pull requests, index of per-jurisdiction notes
 CONTRIBUTING.md      how to submit corrections
 legislation/         one Markdown file per jurisdiction
