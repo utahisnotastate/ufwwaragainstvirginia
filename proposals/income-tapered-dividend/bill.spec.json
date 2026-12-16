@@ -1,0 +1,86 @@
+{
+  "$schema": "./bill.schema.json",
+  "spec_version": "2.0.0",
+  "jurisdiction": "US-VA",
+  "short_title": "Virginia Dividend Fiscal Durability and Rules-as-Code Act",
+  "license": "CC0-1.0",
+  "status": "Model statute. Parameters are illustrative; the funding source is not yet specified.",
+  "legal_precedence": {
+    "enacted_statute_controls": true,
+    "good_faith_taxpayer_safe_harbor_section": "Sec_201_b",
+    "reconciliation_window_days": 60
+  },
+  "benefit_formula": {
+    "section_ref": "Sec_103",
+    "curve_type": "c1_cosine_taper",
+    "parameters_modeled": true,
+    "d_max_usd": 1200.0,
+    "d_min_usd": 200.0,
+    "y_start_usd": 120000.0,
+    "taper_width_usd": 100000.0,
+    "anti_cliff_max_marginal_clawback": 0.05
+  },
+  "solvency_clamp": {
+    "section_ref": "Sec_104",
+    "no_deficit_authority": true,
+    "non_severable_from_benefit_formula": true,
+    "target_reserve_ratio_of_3yr_avg_rev": 0.33,
+    "max_payout_ratio_at_target": 0.85,
+    "min_payout_ratio_at_zero_reserve": 0.65,
+    "hard_reserve_draw_cap_fraction": 0.50
+  },
+  "bounded_rulemaking": {
+    "section_ref": "Sec_202",
+    "agency_may_modify_formula_parameters": false,
+    "permitted_rule_domains": [
+      "identity_verification",
+      "disbursement_rails",
+      "fraud_prevention_controls"
+    ]
+  },
+  "kpi_sunset": {
+    "section_ref": "Sec_301",
+    "audit_body": "JLARC",
+    "audit_cycle_months": 48,
+    "target_overhead_ratio": 0.015,
+    "sunset_trigger_overhead_ratio": 0.025,
+    "target_improper_payment_ratio": 0.0075,
+    "sunset_trigger_improper_payment_ratio": 0.020,
+    "consecutive_breach_years_for_reauthorization": 2
+  },
+  "benefit_test_vectors": [
+    { "label": "zero_income", "agi_usd": 0.0, "expected_dividend_usd": 1200.0 },
+    { "label": "taper_start", "agi_usd": 120000.0, "expected_dividend_usd": 1200.0 },
+    { "label": "taper_quarter", "agi_usd": 145000.0, "expected_dividend_usd": 1053.553391 },
+    { "label": "taper_midpoint", "agi_usd": 170000.0, "expected_dividend_usd": 700.0 },
+    { "label": "taper_three_quarter", "agi_usd": 195000.0, "expected_dividend_usd": 346.446609 },
+    { "label": "taper_end", "agi_usd": 220000.0, "expected_dividend_usd": 200.0 },
+    { "label": "high_income_floor", "agi_usd": 500000.0, "expected_dividend_usd": 200.0 }
+  ],
+  "solvency_test_vectors": [
+    {
+      "label": "healthy_reserve_surplus",
+      "avg_3yr_rev_usd": 4500000000.0,
+      "opening_reserve_usd": 1800000000.0,
+      "dedicated_rev_usd": 4600000000.0,
+      "expected_disbursement_usd": 3910000000.0,
+      "expected_ending_reserve_usd": 2490000000.0
+    },
+    {
+      "label": "half_target_reserve_taper",
+      "avg_3yr_rev_usd": 4500000000.0,
+      "opening_reserve_usd": 742500000.0,
+      "dedicated_rev_usd": 3000000000.0,
+      "expected_disbursement_usd": 2250000000.0,
+      "expected_ending_reserve_usd": 1492500000.0
+    },
+    {
+      "label": "zero_reserve_rebuild",
+      "avg_3yr_rev_usd": 4500000000.0,
+      "opening_reserve_usd": 0.0,
+      "dedicated_rev_usd": 2000000000.0,
+      "expected_disbursement_usd": 1300000000.0,
+      "expected_ending_reserve_usd": 700000000.0
+    }
+  ]
+}

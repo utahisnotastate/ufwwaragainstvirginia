@@ -1,0 +1,754 @@
+{
+  "schema_version": "1.0.0",
+  "verified_on": "2026-12-16",
+  "legend": {
+    "ICA": "initiated constitutional amendment",
+    "IS": "initiated state statute (direct unless noted)",
+    "VR": "veto referendum"
+  },
+  "initiative_source": "Ballotpedia, verified 2026-12-16: 26 states plus D.C.; 21 allow initiated statutes; 18 allow initiated amendments. Confirm details with each state's election office.",
+  "note": "A petition entry is 'verified' only after its statute text was read. The compiler refuses to_verify entries.",
+  "jurisdictions": [
+    {
+      "jurisdiction": "Federal (FTC)",
+      "petition": {
+        "status": "verified",
+        "statute": "5 U.S.C. 553(e); 16 C.F.R. 1.31",
+        "who": "interested person",
+        "clock_days": null,
+        "clock": "No fixed deadline; act within a reasonable time (5 U.S.C. 555(b)); statement of grounds on denial (555(e))",
+        "filing": "Email ElectronicFilings@ftc.gov or mail",
+        "source": "eCFR 16 CFR 1.31"
+      },
+      "initiative": "n/a"
+    },
+    {
+      "jurisdiction": "Alabama",
+      "petition": {
+        "status": "to_verify",
+        "statute": null,
+        "who": null,
+        "clock_days": null,
+        "clock": null,
+        "filing": null,
+        "source": null
+      },
+      "initiative": "None"
+    },
+    {
+      "jurisdiction": "Alaska",
+      "petition": {
+        "status": "to_verify",
+        "statute": null,
+        "who": null,
+        "clock_days": null,
+        "clock": null,
+        "filing": null,
+        "source": null
+      },
+      "initiative": "IS(indirect), VR"
+    },
+    {
+      "jurisdiction": "Arizona",
+      "petition": {
+        "status": "to_verify",
+        "statute": null,
+        "who": null,
+        "clock_days": null,
+        "clock": null,
+        "filing": null,
+        "source": null
+      },
+      "initiative": "ICA, IS, VR"
+    },
+    {
+      "jurisdiction": "Arkansas",
+      "petition": {
+        "status": "to_verify",
+        "statute": null,
+        "who": null,
+        "clock_days": null,
+        "clock": null,
+        "filing": null,
+        "source": null
+      },
+      "initiative": "ICA, IS, VR"
+    },
+    {
+      "jurisdiction": "California",
+      "petition": {
+        "status": "to_verify",
+        "statute": null,
+        "who": null,
+        "clock_days": null,
+        "clock": null,
+        "filing": null,
+        "source": null
+      },
+      "initiative": "ICA, IS, VR"
+    },
+    {
+      "jurisdiction": "Colorado",
+      "petition": {
+        "status": "to_verify",
+        "statute": null,
+        "who": null,
+        "clock_days": null,
+        "clock": null,
+        "filing": null,
+        "source": null
+      },
+      "initiative": "ICA, IS, VR"
+    },
+    {
+      "jurisdiction": "Connecticut",
+      "petition": {
+        "status": "verified",
+        "statute": "Conn. Gen. Stat. 4-174",
+        "who": "interested person (courts require a specific, legally protectable interest)",
+        "clock_days": 30,
+        "clock": "Deny in writing with reasons, or begin rulemaking, within 30 days",
+        "filing": "To the agency",
+        "source": "Justia; CGA"
+      },
+      "initiative": "None"
+    },
+    {
+      "jurisdiction": "Delaware",
+      "petition": {
+        "status": "to_verify",
+        "statute": null,
+        "who": null,
+        "clock_days": null,
+        "clock": null,
+        "filing": null,
+        "source": null
+      },
+      "initiative": "None"
+    },
+    {
+      "jurisdiction": "District of Columbia",
+      "petition": {
+        "status": "to_verify",
+        "statute": null,
+        "who": null,
+        "clock_days": null,
+        "clock": null,
+        "filing": null,
+        "source": null
+      },
+      "initiative": "Initiative and referendum"
+    },
+    {
+      "jurisdiction": "Florida",
+      "petition": {
+        "status": "to_verify",
+        "statute": null,
+        "who": null,
+        "clock_days": null,
+        "clock": null,
+        "filing": null,
+        "source": null
+      },
+      "initiative": "ICA"
+    },
+    {
+      "jurisdiction": "Georgia",
+      "petition": {
+        "status": "to_verify",
+        "statute": null,
+        "who": null,
+        "clock_days": null,
+        "clock": null,
+        "filing": null,
+        "source": null
+      },
+      "initiative": "None"
+    },
+    {
+      "jurisdiction": "Hawaii",
+      "petition": {
+        "status": "to_verify",
+        "statute": null,
+        "who": null,
+        "clock_days": null,
+        "clock": null,
+        "filing": null,
+        "source": null
+      },
+      "initiative": "None"
+    },
+    {
+      "jurisdiction": "Idaho",
+      "petition": {
+        "status": "to_verify",
+        "statute": null,
+        "who": null,
+        "clock_days": null,
+        "clock": null,
+        "filing": null,
+        "source": null
+      },
+      "initiative": "IS, VR"
+    },
+    {
+      "jurisdiction": "Illinois",
+      "petition": {
+        "status": "to_verify",
+        "statute": null,
+        "who": null,
+        "clock_days": null,
+        "clock": null,
+        "filing": null,
+        "source": null
+      },
+      "initiative": "ICA"
+    },
+    {
+      "jurisdiction": "Indiana",
+      "petition": {
+        "status": "to_verify",
+        "statute": null,
+        "who": null,
+        "clock_days": null,
+        "clock": null,
+        "filing": null,
+        "source": null
+      },
+      "initiative": "None"
+    },
+    {
+      "jurisdiction": "Iowa",
+      "petition": {
+        "status": "to_verify",
+        "statute": null,
+        "who": null,
+        "clock_days": null,
+        "clock": null,
+        "filing": null,
+        "source": null
+      },
+      "initiative": "None"
+    },
+    {
+      "jurisdiction": "Kansas",
+      "petition": {
+        "status": "verified",
+        "statute": "None (no general public petition right under K.S.A. 77-415 et seq.)",
+        "who": "n/a",
+        "clock_days": null,
+        "clock": "No statutory deadline; use legislators or JCARR (K.S.A. 77-436)",
+        "filing": "Letter to agency; testimony to JCARR",
+        "source": "ksrevisor.gov"
+      },
+      "initiative": "None"
+    },
+    {
+      "jurisdiction": "Kentucky",
+      "petition": {
+        "status": "to_verify",
+        "statute": null,
+        "who": null,
+        "clock_days": null,
+        "clock": null,
+        "filing": null,
+        "source": null
+      },
+      "initiative": "None"
+    },
+    {
+      "jurisdiction": "Louisiana",
+      "petition": {
+        "status": "to_verify",
+        "statute": null,
+        "who": null,
+        "clock_days": null,
+        "clock": null,
+        "filing": null,
+        "source": null
+      },
+      "initiative": "None"
+    },
+    {
+      "jurisdiction": "Maine",
+      "petition": {
+        "status": "to_verify",
+        "statute": null,
+        "who": null,
+        "clock_days": null,
+        "clock": null,
+        "filing": null,
+        "source": null
+      },
+      "initiative": "IS(indirect), VR"
+    },
+    {
+      "jurisdiction": "Maryland",
+      "petition": {
+        "status": "to_verify",
+        "statute": null,
+        "who": null,
+        "clock_days": null,
+        "clock": null,
+        "filing": null,
+        "source": null
+      },
+      "initiative": "VR"
+    },
+    {
+      "jurisdiction": "Massachusetts",
+      "petition": {
+        "status": "to_verify",
+        "statute": null,
+        "who": null,
+        "clock_days": null,
+        "clock": null,
+        "filing": null,
+        "source": null
+      },
+      "initiative": "ICA(indirect), IS(indirect), VR"
+    },
+    {
+      "jurisdiction": "Michigan",
+      "petition": {
+        "status": "to_verify",
+        "statute": null,
+        "who": null,
+        "clock_days": null,
+        "clock": null,
+        "filing": null,
+        "source": null
+      },
+      "initiative": "ICA, IS(indirect), VR"
+    },
+    {
+      "jurisdiction": "Minnesota",
+      "petition": {
+        "status": "verified",
+        "statute": "Minn. Stat. 14.09; Minn. R. 1400.2040",
+        "who": "any person",
+        "clock_days": 60,
+        "clock": "Specific, detailed written reply within 60 days",
+        "filing": "In person or by U.S. mail to the agency head (not email)",
+        "source": "revisor.mn.gov"
+      },
+      "initiative": "None"
+    },
+    {
+      "jurisdiction": "Mississippi",
+      "petition": {
+        "status": "to_verify",
+        "statute": null,
+        "who": null,
+        "clock_days": null,
+        "clock": null,
+        "filing": null,
+        "source": null
+      },
+      "initiative": "ICA(indirect) - INOPERATIVE since 2021 (Butler v. Watson); 2026 restoration failed"
+    },
+    {
+      "jurisdiction": "Missouri",
+      "petition": {
+        "status": "to_verify",
+        "statute": null,
+        "who": null,
+        "clock_days": null,
+        "clock": null,
+        "filing": null,
+        "source": null
+      },
+      "initiative": "ICA, IS, VR"
+    },
+    {
+      "jurisdiction": "Montana",
+      "petition": {
+        "status": "to_verify",
+        "statute": null,
+        "who": null,
+        "clock_days": null,
+        "clock": null,
+        "filing": null,
+        "source": null
+      },
+      "initiative": "ICA, IS, VR"
+    },
+    {
+      "jurisdiction": "Nebraska",
+      "petition": {
+        "status": "to_verify",
+        "statute": null,
+        "who": null,
+        "clock_days": null,
+        "clock": null,
+        "filing": null,
+        "source": null
+      },
+      "initiative": "ICA, IS, VR"
+    },
+    {
+      "jurisdiction": "Nevada",
+      "petition": {
+        "status": "to_verify",
+        "statute": null,
+        "who": null,
+        "clock_days": null,
+        "clock": null,
+        "filing": null,
+        "source": null
+      },
+      "initiative": "ICA, IS(indirect), VR"
+    },
+    {
+      "jurisdiction": "New Hampshire",
+      "petition": {
+        "status": "verified",
+        "statute": "RSA 541-A:4",
+        "who": "any interested person",
+        "clock_days": 30,
+        "clock": "Grant or deny within 30 days (boards: 30 days after next meeting); if granted, begin rulemaking within 120 days",
+        "filing": "To the agency; check its procedural rules for form",
+        "source": "gc.nh.gov"
+      },
+      "initiative": "None"
+    },
+    {
+      "jurisdiction": "New Jersey",
+      "petition": {
+        "status": "to_verify",
+        "statute": null,
+        "who": null,
+        "clock_days": null,
+        "clock": null,
+        "filing": null,
+        "source": null
+      },
+      "initiative": "None"
+    },
+    {
+      "jurisdiction": "New Mexico",
+      "petition": {
+        "status": "to_verify",
+        "statute": null,
+        "who": null,
+        "clock_days": null,
+        "clock": null,
+        "filing": null,
+        "source": null
+      },
+      "initiative": "VR"
+    },
+    {
+      "jurisdiction": "New York",
+      "petition": {
+        "status": "to_verify",
+        "statute": null,
+        "who": null,
+        "clock_days": null,
+        "clock": null,
+        "filing": null,
+        "source": null
+      },
+      "initiative": "None"
+    },
+    {
+      "jurisdiction": "North Carolina",
+      "petition": {
+        "status": "to_verify",
+        "statute": null,
+        "who": null,
+        "clock_days": null,
+        "clock": null,
+        "filing": null,
+        "source": null
+      },
+      "initiative": "None"
+    },
+    {
+      "jurisdiction": "North Dakota",
+      "petition": {
+        "status": "to_verify",
+        "statute": null,
+        "who": null,
+        "clock_days": null,
+        "clock": null,
+        "filing": null,
+        "source": null
+      },
+      "initiative": "ICA, IS, VR"
+    },
+    {
+      "jurisdiction": "Ohio",
+      "petition": {
+        "status": "to_verify",
+        "statute": null,
+        "who": null,
+        "clock_days": null,
+        "clock": null,
+        "filing": null,
+        "source": null
+      },
+      "initiative": "ICA, IS(indirect), VR"
+    },
+    {
+      "jurisdiction": "Oklahoma",
+      "petition": {
+        "status": "to_verify",
+        "statute": null,
+        "who": null,
+        "clock_days": null,
+        "clock": null,
+        "filing": null,
+        "source": null
+      },
+      "initiative": "ICA, IS, VR"
+    },
+    {
+      "jurisdiction": "Oregon",
+      "petition": {
+        "status": "to_verify",
+        "statute": null,
+        "who": null,
+        "clock_days": null,
+        "clock": null,
+        "filing": null,
+        "source": null
+      },
+      "initiative": "ICA, IS, VR"
+    },
+    {
+      "jurisdiction": "Pennsylvania",
+      "petition": {
+        "status": "to_verify",
+        "statute": null,
+        "who": null,
+        "clock_days": null,
+        "clock": null,
+        "filing": null,
+        "source": null
+      },
+      "initiative": "None"
+    },
+    {
+      "jurisdiction": "Rhode Island",
+      "petition": {
+        "status": "to_verify",
+        "statute": null,
+        "who": null,
+        "clock_days": null,
+        "clock": null,
+        "filing": null,
+        "source": null
+      },
+      "initiative": "None"
+    },
+    {
+      "jurisdiction": "South Carolina",
+      "petition": {
+        "status": "to_verify",
+        "statute": null,
+        "who": null,
+        "clock_days": null,
+        "clock": null,
+        "filing": null,
+        "source": null
+      },
+      "initiative": "None"
+    },
+    {
+      "jurisdiction": "South Dakota",
+      "petition": {
+        "status": "to_verify",
+        "statute": null,
+        "who": null,
+        "clock_days": null,
+        "clock": null,
+        "filing": null,
+        "source": null
+      },
+      "initiative": "ICA, IS, VR"
+    },
+    {
+      "jurisdiction": "Tennessee",
+      "petition": {
+        "status": "to_verify",
+        "statute": null,
+        "who": null,
+        "clock_days": null,
+        "clock": null,
+        "filing": null,
+        "source": null
+      },
+      "initiative": "None"
+    },
+    {
+      "jurisdiction": "Texas",
+      "petition": {
+        "status": "to_verify",
+        "statute": null,
+        "who": null,
+        "clock_days": null,
+        "clock": null,
+        "filing": null,
+        "source": null
+      },
+      "initiative": "None"
+    },
+    {
+      "jurisdiction": "Utah",
+      "petition": {
+        "status": "verified",
+        "statute": "Utah Code 63G-3-601; Utah Admin. Code R15-2",
+        "who": "interested person",
+        "clock_days": 60,
+        "clock": "Deny in writing or begin rulemaking within 60 days (boards: 80); petitioner may seek mandamus if no action",
+        "filing": "Use the R15-2 petition form",
+        "source": "le.utah.gov"
+      },
+      "initiative": "IS(direct and indirect), VR"
+    },
+    {
+      "jurisdiction": "Vermont",
+      "petition": {
+        "status": "to_verify",
+        "statute": null,
+        "who": null,
+        "clock_days": null,
+        "clock": null,
+        "filing": null,
+        "source": null
+      },
+      "initiative": "None"
+    },
+    {
+      "jurisdiction": "Virginia",
+      "petition": {
+        "status": "verified",
+        "statute": "Va. Code 2.2-4007",
+        "who": "any person",
+        "clock_days": 90,
+        "clock": "Register notice within 14 days; 21-day comment; decision 90 days after comment closes; no judicial review",
+        "filing": "To the agency directly (email or mail)",
+        "source": "law.lis.virginia.gov"
+      },
+      "initiative": "None"
+    },
+    {
+      "jurisdiction": "Washington",
+      "petition": {
+        "status": "to_verify",
+        "statute": null,
+        "who": null,
+        "clock_days": null,
+        "clock": null,
+        "filing": null,
+        "source": null
+      },
+      "initiative": "IS(direct and indirect), VR"
+    },
+    {
+      "jurisdiction": "West Virginia",
+      "petition": {
+        "status": "to_verify",
+        "statute": null,
+        "who": null,
+        "clock_days": null,
+        "clock": null,
+        "filing": null,
+        "source": null
+      },
+      "initiative": "None"
+    },
+    {
+      "jurisdiction": "Wisconsin",
+      "petition": {
+        "status": "to_verify",
+        "statute": null,
+        "who": null,
+        "clock_days": null,
+        "clock": null,
+        "filing": null,
+        "source": null
+      },
+      "initiative": "None"
+    },
+    {
+      "jurisdiction": "Wyoming",
+      "petition": {
+        "status": "to_verify",
+        "statute": null,
+        "who": null,
+        "clock_days": null,
+        "clock": null,
+        "filing": null,
+        "source": null
+      },
+      "initiative": "IS(indirect), VR"
+    },
+    {
+      "jurisdiction": "American Samoa",
+      "petition": {
+        "status": "to_verify",
+        "statute": null,
+        "who": null,
+        "clock_days": null,
+        "clock": null,
+        "filing": null,
+        "source": null
+      },
+      "initiative": "to_verify"
+    },
+    {
+      "jurisdiction": "Guam",
+      "petition": {
+        "status": "to_verify",
+        "statute": null,
+        "who": null,
+        "clock_days": null,
+        "clock": null,
+        "filing": null,
+        "source": null
+      },
+      "initiative": "to_verify"
+    },
+    {
+      "jurisdiction": "Northern Mariana Islands",
+      "petition": {
+        "status": "to_verify",
+        "statute": null,
+        "who": null,
+        "clock_days": null,
+        "clock": null,
+        "filing": null,
+        "source": null
+      },
+      "initiative": "to_verify"
+    },
+    {
+      "jurisdiction": "Puerto Rico",
+      "petition": {
+        "status": "to_verify",
+        "statute": null,
+        "who": null,
+        "clock_days": null,
+        "clock": null,
+        "filing": null,
+        "source": null
+      },
+      "initiative": "to_verify"
+    },
+    {
+      "jurisdiction": "U.S. Virgin Islands",
+      "petition": {
+        "status": "to_verify",
+        "statute": null,
+        "who": null,
+        "clock_days": null,
+        "clock": null,
+        "filing": null,
+        "source": null
+      },
+      "initiative": "to_verify"
+    }
+  ]
+}

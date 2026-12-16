@@ -198,3 +198,19 @@ bodies goes through records requests, formal comment periods, and legislators' o
 Figures for the electricity tax and the exemption come from law-firm and press summaries of the 2026 budget,
 not from the budget bill itself. Replacing them with citations to the enacted text is a good first pull
 request.
+
+## Formula-transparency track (added 2026-12-16)
+
+Runs alongside the dividend plan and doesn't change it. Petitions to the Virginia Department of Taxation and the
+FTC were filed on December 16, 2026. Next steps:
+
+1. Record the *Virginia Register* date when the notice is published (due to be sent by December 30, 2026), and add
+   every agency response to `petitions/`, verbatim.
+2. Verify more state petition routes one at a time, reading each statute ([directory/](directory/)).
+3. Find in-state petitioners for Connecticut, Minnesota, New Hampshire and Utah. Each needs a resident with a
+   real, stated interest.
+4. Voluntary pricing specs: scan only what a seller publishes itself, give a correction window, and report
+   results neutrally under the *proposed* standard.
+
+See [docs/formula-transparency.md](docs/formula-transparency.md) and [docs/docket_timeline.md](docs/docket_timeline.md).
+

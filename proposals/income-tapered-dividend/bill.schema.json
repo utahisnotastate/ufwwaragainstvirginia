@@ -1,0 +1,115 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/utahisnotastate/ufwwaragainstvirginia/proposals/income-tapered-dividend/bill.schema.json",
+  "title": "Virginia Dividend Rules-as-Code Specification",
+  "description": "Structural and policy locks. Checks across fields, such as d_max > d_min and the analytic slope cap, live in test_bill_spec_conformance.py because JSON Schema cannot express them.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "spec_version", "jurisdiction", "short_title", "license", "legal_precedence",
+    "benefit_formula", "solvency_clamp", "bounded_rulemaking", "kpi_sunset",
+    "benefit_test_vectors", "solvency_test_vectors"
+  ],
+  "properties": {
+    "$schema": { "type": "string" },
+    "status": { "type": "string" },
+    "spec_version": { "type": "string", "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$" },
+    "jurisdiction": { "type": "string", "pattern": "^US-[A-Z]{2}$" },
+    "short_title": { "type": "string", "minLength": 5 },
+    "license": { "const": "CC0-1.0" },
+    "legal_precedence": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["enacted_statute_controls", "reconciliation_window_days"],
+      "properties": {
+        "enacted_statute_controls": { "const": true },
+        "good_faith_taxpayer_safe_harbor_section": { "type": "string" },
+        "reconciliation_window_days": { "type": "integer", "minimum": 1, "maximum": 90 }
+      }
+    },
+    "benefit_formula": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["curve_type", "d_max_usd", "d_min_usd", "y_start_usd", "taper_width_usd", "anti_cliff_max_marginal_clawback"],
+      "properties": {
+        "section_ref": { "type": "string" },
+        "curve_type": { "const": "c1_cosine_taper" },
+        "parameters_modeled": { "type": "boolean" },
+        "d_max_usd": { "type": "number", "exclusiveMinimum": 0 },
+        "d_min_usd": { "type": "number", "minimum": 0 },
+        "y_start_usd": { "type": "number", "minimum": 0 },
+        "taper_width_usd": { "type": "number", "exclusiveMinimum": 0 },
+        "anti_cliff_max_marginal_clawback": { "type": "number", "exclusiveMinimum": 0, "maximum": 0.05 }
+      }
+    },
+    "solvency_clamp": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["no_deficit_authority", "non_severable_from_benefit_formula", "target_reserve_ratio_of_3yr_avg_rev",
+                   "max_payout_ratio_at_target", "min_payout_ratio_at_zero_reserve", "hard_reserve_draw_cap_fraction"],
+      "properties": {
+        "section_ref": { "type": "string" },
+        "no_deficit_authority": { "const": true },
+        "non_severable_from_benefit_formula": { "const": true },
+        "target_reserve_ratio_of_3yr_avg_rev": { "type": "number", "minimum": 0.15, "maximum": 1.0 },
+        "max_payout_ratio_at_target": { "type": "number", "minimum": 0.50, "maximum": 0.95 },
+        "min_payout_ratio_at_zero_reserve": { "type": "number", "minimum": 0.30, "maximum": 0.80 },
+        "hard_reserve_draw_cap_fraction": { "type": "number", "minimum": 0.0, "maximum": 0.50 }
+      }
+    },
+    "bounded_rulemaking": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["agency_may_modify_formula_parameters", "permitted_rule_domains"],
+      "properties": {
+        "section_ref": { "type": "string" },
+        "agency_may_modify_formula_parameters": { "const": false },
+        "permitted_rule_domains": { "type": "array", "minItems": 1, "uniqueItems": true, "items": { "type": "string" } }
+      }
+    },
+    "kpi_sunset": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["audit_cycle_months", "sunset_trigger_overhead_ratio", "sunset_trigger_improper_payment_ratio",
+                   "consecutive_breach_years_for_reauthorization"],
+      "properties": {
+        "section_ref": { "type": "string" },
+        "audit_body": { "type": "string" },
+        "audit_cycle_months": { "type": "integer", "minimum": 12, "maximum": 60 },
+        "target_overhead_ratio": { "type": "number", "minimum": 0 },
+        "sunset_trigger_overhead_ratio": { "type": "number", "exclusiveMinimum": 0, "maximum": 0.05 },
+        "target_improper_payment_ratio": { "type": "number", "minimum": 0 },
+        "sunset_trigger_improper_payment_ratio": { "type": "number", "exclusiveMinimum": 0, "maximum": 0.05 },
+        "consecutive_breach_years_for_reauthorization": { "type": "integer", "minimum": 1, "maximum": 3 }
+      }
+    },
+    "benefit_test_vectors": {
+      "type": "array", "minItems": 5,
+      "items": {
+        "type": "object", "additionalProperties": false,
+        "required": ["label", "agi_usd", "expected_dividend_usd"],
+        "properties": {
+          "label": { "type": "string" },
+          "agi_usd": { "type": "number", "minimum": 0 },
+          "expected_dividend_usd": { "type": "number", "minimum": 0 }
+        }
+      }
+    },
+    "solvency_test_vectors": {
+      "type": "array", "minItems": 3,
+      "items": {
+        "type": "object", "additionalProperties": false,
+        "required": ["label", "avg_3yr_rev_usd", "opening_reserve_usd", "dedicated_rev_usd",
+                     "expected_disbursement_usd", "expected_ending_reserve_usd"],
+        "properties": {
+          "label": { "type": "string" },
+          "avg_3yr_rev_usd": { "type": "number", "minimum": 0 },
+          "opening_reserve_usd": { "type": "number", "minimum": 0 },
+          "dedicated_rev_usd": { "type": "number", "minimum": 0 },
+          "expected_disbursement_usd": { "type": "number", "minimum": 0 },
+          "expected_ending_reserve_usd": { "type": "number", "minimum": 0 }
+        }
+      }
+    }
+  }
+}

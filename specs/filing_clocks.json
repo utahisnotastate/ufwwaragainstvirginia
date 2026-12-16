@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.0.0",
+  "filings": [
+    {
+      "id": "va_tax_2_2_4007",
+      "filed": "2026-12-16",
+      "status": "filed",
+      "steps": [
+        {"name": "Notice sent to Virginia Register", "days_after": 14, "anchor": "filed", "binding": true, "source": "Va. Code 2.2-4007(B)"},
+        {"name": "Public comment period after Register publication", "days_after": 21, "anchor": "register_publication", "binding": true, "source": "Va. Code 2.2-4007(C)"},
+        {"name": "Written decision after comment period closes", "days_after": 90, "anchor": "comment_close", "binding": true, "source": "Va. Code 2.2-4007(C); not subject to judicial review"}
+      ]
+    },
+    {
+      "id": "ftc_16_cfr_1_31",
+      "filed": "2026-12-16",
+      "status": "filed",
+      "steps": [
+        {"name": "Docketing and Federal Register notice", "days_after": null, "anchor": "filed", "binding": false, "source": "16 CFR 1.31: no fixed deadline"},
+        {"name": "Public comment period after notice", "days_after": 30, "anchor": "fr_notice", "binding": true, "source": "16 CFR 1.31(f)"},
+        {"name": "Self-imposed follow-up if not docketed", "days_after": 60, "anchor": "filed", "binding": false, "source": "petitioner's own reminder; 5 U.S.C. 555(b) requires action within a reasonable time"}
+      ]
+    },
+    {
+      "id": "ct_4_174_template",
+      "filed": null,
+      "status": "template_for_ct_resident",
+      "steps": [
+        {"name": "Agency grants (starts rulemaking) or denies in writing", "days_after": 30, "anchor": "filed", "binding": true, "source": "CGS 4-174"}
+      ]
+    }
+  ]
+}
