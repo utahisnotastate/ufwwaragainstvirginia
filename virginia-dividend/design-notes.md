@@ -40,3 +40,39 @@ Checking the proposals against the model showed something the earlier draft of t
 say: for about twenty years, building a fund pays residents **less** than simply passing the tax through.
 That is now stated at the top of [fiscal-model.md](fiscal-model.md). The case for the fund is permanence, and
 the case has to be made on those terms.
+
+## Second review, 2026-12-16
+
+A further set of proposals arrived as an "audit" of the repository written from its file list and byte
+counts, without the files being read, plus two scripts. Each claim was checked against the files.
+
+| Claim or proposal | Finding | Outcome |
+| --- | --- | --- |
+| Connecticut and Kansas are missing | True, and already documented as deliberate in README.md, CONTRIBUTING.md and ISSUES.md | No stubs written, for the reason in the first review. The new checker now fails if either file appears without the docs being updated |
+| Files differ in size, so depth is uneven | True of byte counts (8 KB to 20 KB notes, 17 KB to 40 KB drafts), but size measures length, not correctness. The legacy drafts are not being repaired one by one | Rejected as a gate. A minimum file size would reward padding |
+| Only Virginia has executable checks | True, and by design: the roadmap gives each state its own funding analysis | No change |
+| There is no CI | True | Adopted: `.github/workflows/checks.yml` runs the 17 fiscal-model tests and a new consistency checker on every pull request |
+| A completeness and citation-hygiene script | The coverage idea is sound. Byte floors and a rule that every file containing "§" must carry a bracketed tag would fail most of the repository without finding a single wrong citation | Adopted in a different form: [`scripts/check_repo.py`](../scripts/check_repo.py) checks coverage against the documented gaps, status banners, the ISSUES.md counts against the notes, the published fiscal tables against the model's real output, test counts and names quoted in the docs, and relative links |
+| Replace the equal dividend with an income-tested curve that phases down smoothly from \$1,200 to \$200 | It contradicts the bill: § 2.2-2385(C) says the amount "shall not vary with ... income". An income test would also need income verification the bill deliberately avoids | Rejected |
+| A 2,000-path Monte Carlo of reserve solvency, with a "conformal" payout floor | The simulated revenue averaged \$4.5 billion a year against an actual cap of \$600 million, and the floor was computed from the same invented draws. The first review rejected the same method for the same reason | Rejected. The existing stress test uses the bill's own formula and real inputs |
+| Shapley-Shubik and Banzhaf power indices, a spatial-voting check and a "Colonel Blotto" media-spending optimizer, over six invented voting blocs | Every input was made up, so every output was too. CONTRIBUTING.md forbids predicting votes, ISSUES.md P-3 already flags the legacy drafts for doing so, and campaign spending is out of scope in the roadmap | Rejected |
+| Self-amending sunset triggers, an interstate reciprocity compact | Ideas, not defects. Both raise legal questions (delegation, the Compact Clause) that would need a primary source before entering the bill | Not adopted now; either can be proposed as an issue under "Changing the policy itself" |
+
+The second script in the proposal was cut off mid-line and could not have run as delivered.
+
+## Third review, 2026-12-16: the "zero politician" pack
+
+A pack of 13 files followed: two rulemaking petitions, a private "covenant", Connecticut and Kansas files, a
+press kit, JSON specs, a script and tests.
+
+| Item | Finding | Outcome |
+| --- | --- | --- |
+| Virginia petition asking the Department of Taxation to publish its credit formulas and a cliff table | A real, low-cost channel: Va. Code § 2.2-4007 lets any person petition an agency, which must take comment and answer in writing. The citations to § 2.2-4007, § 58.1-203, 23VAC10-11 and the reserved Chapter 30 check out | Adopted as a side proposal in [`proposals/formula-transparency/`](../proposals/formula-transparency/), rewritten: personal contact details removed, the unrelated constitutional citation dropped, the first request limited to individual income tax, and the penalty "safe harbor" turned into an open question because a regulation may not be able to waive a statutory penalty |
+| Formula spec and cliff-detection test | Useful format. The original test only compared the spec's sample points, so it could miss a cliff between them | Adopted: `cliff_check.py` evaluates each formula and scans every dollar, with its own test file |
+| Federal petition to the FTC | A different subject (private-sector fee schedules) aimed at a federal agency. Out of this repository's scope | Not added. It could be filed personally |
+| A private "covenant" said to bind signatories and every beneficiary in all 56 jurisdictions with "zero legislative approval" | A contract binds those who sign it; it cannot create a public dividend or bind people who never agreed. The headline claim is false, and it reuses the income-tested curve already rejected | Rejected |
+| Connecticut and Kansas "drop-in" files | Four one-line section summaries each, built on the covenant and the unverified citations; no bill text | Rejected, for the reason in the first review |
+| Press kit with debate "pivots" | Claims of "math-verified" solvency rest on invented numbers, and the slogans break the editorial standards in CONTRIBUTING.md | Rejected |
+| Script estimating each channel's chance of success and a legislator "adoption cascade" | Every probability and utility weight was typed in by hand; the tests assert the outcomes those numbers were chosen to produce. The trust "solvency" test cannot fail, because its payout rule never lets the balance go below the floor | Rejected |
+| Extra CC0 "credit waiver" | The repository is already CC0 and the README already says "put your own name on it" | Not needed |
+

@@ -1,0 +1,31 @@
+name: checks
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.10", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Fiscal model tests (the bill's rules)
+        working-directory: virginia-dividend
+        run: python -m unittest test_fiscal_model -v
+      - name: Formula-transparency proposal tests
+        working-directory: proposals/formula-transparency
+        run: python -m unittest test_cliff_check -v && python cliff_check.py
+      - name: Repository checker tests
+        run: python -m unittest discover -s scripts -p "test_*.py" -v
+      - name: Repository consistency checks
+        run: python scripts/check_repo.py
