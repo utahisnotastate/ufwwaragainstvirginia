@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.0.0",
+  "note": "Every figure carries its source. Figures marked model are illustrative inputs, not forecasts. Re-check sourced figures each session; Connecticut's volatility cap threshold has been amended repeatedly.",
+  "connecticut": {
+    "revenue_cap_pct": {"value": 0.9875, "source": "CGS 2-33c (98.75% for FY 2023 and after)"},
+    "brf_cap_pct_of_net_gf": {"value": 0.18, "source": "OLR 2025-R-0142; OFA FY 26 projections"},
+    "volatility_threshold_fy26_musd": {"value": 4728.6, "source": "OPM Comptroller letters Apr/Jun 2026 (adopted budget); P.A. 26-68 later revised it, so confirm current value"},
+    "threshold_growth_rate": {"value": 0.035, "source": "model (statute indexes to 5-year CAGR of state personal income)"},
+    "net_gf_appropriations_fy26_musd": {"value": 23000.0, "source": "model"},
+    "opening_brf_musd": {"value": 4140.0, "source": "model (18% of model appropriations)"},
+    "volatile_receipts_mean_multiple_of_threshold": {"value": 1.18, "source": "model"},
+    "volatile_receipts_sd_musd": {"value": 750.0, "source": "model"},
+    "dividend_share_of_post_brf_spillover": {"value": 0.40, "source": "Batch 2 model bill, Option B"},
+    "bond_covenant_window": {"value": "through FY 2033 unless General Assembly resolves by June 30, 2028 to end it after FY 2028", "source": "P.A. 23-1 sec. 14 (OLR summary)"}
+  },
+  "kansas": {
+    "eis_threshold_usd": {"value": 1000000.0, "source": "K.S.A. 77-416(b), 77-441: implementation and compliance costs to businesses, local governments and individuals over the first 5 years"},
+    "sgf_ending_balance_target_pct": {"value": 0.075, "source": "K.S.A. 75-6702 (KLRD briefing book)"},
+    "external_cost_table_usd": {
+      "businesses": [0, 0, 0, 0, 0],
+      "local_governments": [0, 0, 0, 0, 0],
+      "individuals": [0, 0, 0, 0, 0],
+      "source": "model: rule binds only the agency; use of published files is voluntary"
+    },
+    "agency_cost_table_usd": {
+      "values": [285000, 65000, 67000, 69000, 71000],
+      "source": "model; reported separately because the K.S.A. 77-416 threshold does not count the agency's own costs"
+    },
+    "rebate_appropriation_cap_usd": {"value": 250000000.0, "source": "model"},
+    "rebate_fund_receipts_usd": {"value": [210000000.0, 275000000.0, 190000000.0], "source": "model"},
+    "rebate_payout_share_of_balance": {"value": 0.85, "source": "Batch 2 model bill"}
+  }
+}

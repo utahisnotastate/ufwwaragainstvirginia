@@ -1,0 +1,58 @@
+{
+  "schema_version": "1.0.0",
+  "proposed_citation": "23VAC10-30-10 through 23VAC10-30-40",
+  "title": "Machine-Readable Statutory Formula & Cliff-Transparency Canonical Specification (Illustrative Reference Schema)",
+  "cliff_disclosure_threshold_per_dollar": 0.1,
+  "formulas": [
+    {
+      "formula_id": "va-illustrative-step-credit-cliff",
+      "description": "Illustrative reference test vector showing a hard-cutoff benefit cliff (> $0.10 marginal loss per dollar) vs. continuous phase-out.",
+      "type": "piecewise_threshold",
+      "cutoff_income_usd": 30000.0,
+      "credit_below_or_equal_usd": 500.0,
+      "credit_above_usd": 0.0,
+      "unit_test_vectors": [
+        {
+          "income_usd": 25000.0,
+          "expected_credit_usd": 500.0
+        },
+        {
+          "income_usd": 30000.0,
+          "expected_credit_usd": 500.0
+        },
+        {
+          "income_usd": 30001.0,
+          "expected_credit_usd": 0.0
+        }
+      ],
+      "expected_cliff_detected": true
+    },
+    {
+      "formula_id": "va-illustrative-smooth-cosine-taper",
+      "description": "Cliff-free continuous cosine taper keeping marginal phase-out strictly <= $0.05 per dollar.",
+      "type": "cosine_taper",
+      "D_max_usd": 1200.0,
+      "y_low_usd": 40000.0,
+      "y_high_usd": 80000.0,
+      "unit_test_vectors": [
+        {
+          "income_usd": 35000.0,
+          "expected_credit_usd": 1200.0
+        },
+        {
+          "income_usd": 40000.0,
+          "expected_credit_usd": 1200.0
+        },
+        {
+          "income_usd": 60000.0,
+          "expected_credit_usd": 600.0
+        },
+        {
+          "income_usd": 80000.0,
+          "expected_credit_usd": 0.0
+        }
+      ],
+      "expected_cliff_detected": false
+    }
+  ]
+}

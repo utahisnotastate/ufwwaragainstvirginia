@@ -1,0 +1,30 @@
+{
+  "schema_version": "1.1.0",
+  "instrument": "ODC-1.0",
+  "title": "Open Dividend Covenant - Cliff-Free Disbursement and Payout Rule (Reference Parameters)",
+  "license": "CC0-1.0",
+  "status": "Illustrative reference values. Real deployment requires counsel and actuarial review.",
+  "disbursement_formula": {
+    "type": "continuous_cosine_taper",
+    "description": "D(y) = D_max for y <= y_low; 0.5 * D_max * (1 + cos(pi * (y - y_low) / (y_high - y_low))) for y_low < y < y_high; 0 for y >= y_high",
+    "parameters": {
+      "D_max_usd": 1200.0,
+      "y_low_usd": 40000.0,
+      "y_high_usd": 80000.0
+    },
+    "max_marginal_taper_rate": 0.05,
+    "analytical_peak_slope": "pi * D_max / (2 * (y_high - y_low)) = 0.0471238898"
+  },
+  "solvency_clamp": {
+    "no_borrowing": true,
+    "reserve_floor_usd": 20000.0,
+    "high_water_mark_usd": 80000.0,
+    "payout_ratio_normal": 0.7,
+    "payout_ratio_defensive": 0.4,
+    "stress_test_paths": 2000
+  },
+  "signatory_remittance_bounds": {
+    "min_net_revenue_rate": 0.0025,
+    "max_net_revenue_rate": 0.05
+  }
+}

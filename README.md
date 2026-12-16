@@ -64,11 +64,20 @@ therefore starts from the income itself.
 
 ## Coverage
 
-54 of 56 jurisdictions: 48 states, the District of Columbia, and all five territories (American Samoa, Guam,
-the Northern Mariana Islands, Puerto Rico, and the U.S. Virgin Islands).
+The legacy package covers 54 of 56 jurisdictions: 48 states, the District of Columbia, and all five territories
+(American Samoa, Guam, the Northern Mariana Islands, Puerto Rico, and the U.S. Virgin Islands).
 
-Connecticut and Kansas have no legacy draft. Under the roadmap they do not need one: the most useful
-contributions now are to the Virginia dividend act and its fiscal model.
+Connecticut and Kansas have no legacy draft. They now have a different kind of draft instead: the
+formula-transparency rule plus a capped dividend or rebate ([legislation/connecticut.md](legislation/connecticut.md),
+[legislation/kansas.md](legislation/kansas.md)). The most useful contributions are still to the Virginia
+dividend act and its fiscal model.
+
+## Formula-transparency track
+
+A second, smaller track asks agencies to publish the formulas they already use for credits and benefits, so
+anyone can check the math and see where benefit cliffs fall. Petitions to the Virginia Department of Taxation
+(Va. Code § 2.2-4007) and the FTC (16 C.F.R. § 1.31) were filed on December 16, 2026. Details, deadlines and
+tools are in [docs/formula-transparency.md](docs/formula-transparency.md).
 
 ## How far to trust this
 
@@ -120,6 +129,15 @@ CONTRIBUTING.md      how to submit corrections
 legislation/         one Markdown file per jurisdiction
 issues/              validation notes for each jurisdiction (corrections, open issues, unverified items)
 LICENSE              CC0 1.0 public-domain dedication
+docs/                formula-transparency track overview and filing timeline
+petitions/           the filed Virginia and FTC petitions (contact details redacted) and checklist
+specs/               machine-readable formula, payout and filing-deadline specs
+scripts/             checks for the specs, CT/KS mechanics, and a gated petition drafter
+directory/           petition routes and ballot initiatives for 56 jurisdictions
+proposals/           alternative designs kept for comparison (not the working draft)
+app/                 local-only verifier web app (127.0.0.1)
+covenant/            draft voluntary dividend contract (not operational)
+tests/               pytest suite for all of the above
 ```
 
 ## Ground rules

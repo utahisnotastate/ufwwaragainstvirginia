@@ -1,0 +1,53 @@
+{
+  "project": "va-formula-transparency",
+  "previous_name": "ufwwaragainstvirginia-zero-politician-apex",
+  "batches_complete": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "filed": [
+    {
+      "id": "va_tax_2_2_4007",
+      "date": "2026-12-16",
+      "to": "joseph.mayer@tax.virginia.gov"
+    },
+    {
+      "id": "ftc_16_cfr_1_31",
+      "date": "2026-12-16",
+      "to": "ElectronicFilings@ftc.gov"
+    },
+    {
+      "id": "ftc_supplement",
+      "date": "2026-12-16",
+      "to": "ElectronicFilings@ftc.gov"
+    }
+  ],
+  "drafted_not_sent": [],
+  "batch2_corrections": [
+    "Kansas $1M rule-cost test cites K.S.A. 77-416/77-441 (not 77-421) and counts only costs to businesses, local governments and individuals",
+    "JCARR bill-introduction power is K.S.A. 77-436(c), not (e)",
+    "Kansas BSF has no fixed statutory percentage; rebate trigger uses the 7.5% SGF ending-balance target (K.S.A. 75-6702)",
+    "CT volatility threshold $4,728.6M (adopted FY26) was revised by P.A. 26-68; kept as a parameter",
+    "CT dividend from post-18% spillover diverts pension paydown; gated behind the bond covenant window (P.A. 23-1 sec. 14) as Option B",
+    "CT 4-174 petition is a template for a CT resident, not for Utah",
+    "Batch 2 verifier's revenue-cap assert and bond_lock_breaches=0 were tautological; replaced by scripts/verify_ct_ks.py"
+  ],
+  "next": "Record Virginia Register date when published; decide on virginia-dividend v2.1",
+  "batch3_corrections": [
+    "virginia-dividend v2.0 clamp never draws the reserve (payout ratio < 1), so it is pro-cyclical; documented and tested, counter-cyclical v2.1 offered",
+    "Conformance test no longer passes silently without jsonschema; schema now rejects unknown fields",
+    "Directory: Mississippi initiative inoperative since 2021; MN petitions must be filed in person or by U.S. mail; NH 30 days; UT 60 days with mandamus",
+    "Petition compiler requires the petitioner's own stated interest instead of a stock 'affected taxpayer/developer' claim",
+    "Docket Swarm replaced: Connecticut needs a CT petitioner; denials framed accurately"
+  ],
+  "batch4_corrections": [
+    "Badges: HMAC shared secret replaced with Ed25519 (public verification, no forgeable fallback key); badges state the covenant is not operational",
+    "Cliff scan: flags only jumps beyond the previous average unit price; linear pricing is no longer a false 'cliff'",
+    "Labels say 'proposed standard', not 'compliant_16cfr466' (no such rule exists)",
+    "Deadlines chain from statute-correct anchors (VA 90 days from comment close, not filing)",
+    "TrustedHost guard against DNS rebinding; loopback-only bind; no silent fallback to built-in spec numbers",
+    "CI references only scripts that exist; ROADMAP drops the docket swarm"
+  ]
+}

@@ -69,6 +69,9 @@ jurisdiction, or one model-language pull request that others then adapt.
   different Washington State drafts; the later one was kept.
 - **Suggested PR:** Draft Connecticut and Kansas from scratch against their own codes (see
   [CONTRIBUTING.md](CONTRIBUTING.md)).
+- **Status (2026-12-16):** Drafts added in [legislation/connecticut.md](legislation/connecticut.md) and
+  [legislation/kansas.md](legislation/kansas.md), with notes in `issues/`. They carry the formula-transparency
+  rule and a capped dividend or rebate, not the legacy three-bill package.
 
 ## Bill I: permitting timelines and licensing reciprocity
 
