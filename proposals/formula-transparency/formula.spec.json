@@ -1,0 +1,65 @@
+{
+  "schema_version": "0.1.0",
+  "title": "Illustrative formula specification for the draft formula-transparency petition",
+  "status": "ILLUSTRATIVE. None of these formulas is an actual Virginia credit or benefit.",
+  "cliff_disclosure_threshold_per_dollar": 0.10,
+  "formulas": [
+    {
+      "formula_id": "illustrative-hard-cutoff",
+      "description": "A $500 credit that disappears entirely one dollar above $30,000: the kind of cliff the petition asks to be flagged.",
+      "type": "piecewise_threshold",
+      "cutoff_income_usd": 30000.0,
+      "credit_below_or_equal_usd": 500.0,
+      "credit_above_usd": 0.0,
+      "unit_test_vectors": [
+        {"income_usd": 25000.0, "expected_credit_usd": 500.0},
+        {"income_usd": 30000.0, "expected_credit_usd": 500.0},
+        {"income_usd": 30001.0, "expected_credit_usd": 0.0}
+      ],
+      "expected_cliff_detected": true
+    },
+    {
+      "formula_id": "illustrative-steep-linear-phaseout",
+      "description": "A $1,200 credit phased out in a straight line over $8,000 of income: 15 cents lost per extra dollar, over the threshold throughout.",
+      "type": "linear_phaseout",
+      "max_credit_usd": 1200.0,
+      "phaseout_start_usd": 20000.0,
+      "phaseout_end_usd": 28000.0,
+      "unit_test_vectors": [
+        {"income_usd": 20000.0, "expected_credit_usd": 1200.0},
+        {"income_usd": 24000.0, "expected_credit_usd": 600.0},
+        {"income_usd": 28000.0, "expected_credit_usd": 0.0}
+      ],
+      "expected_cliff_detected": true
+    },
+    {
+      "formula_id": "illustrative-gentle-linear-phaseout",
+      "description": "The same $1,200 credit phased out over $40,000: 3 cents per extra dollar.",
+      "type": "linear_phaseout",
+      "max_credit_usd": 1200.0,
+      "phaseout_start_usd": 40000.0,
+      "phaseout_end_usd": 80000.0,
+      "unit_test_vectors": [
+        {"income_usd": 40000.0, "expected_credit_usd": 1200.0},
+        {"income_usd": 60000.0, "expected_credit_usd": 600.0},
+        {"income_usd": 80000.0, "expected_credit_usd": 0.0}
+      ],
+      "expected_cliff_detected": false
+    },
+    {
+      "formula_id": "illustrative-cosine-taper",
+      "description": "The same $1,200 credit tapered along a cosine curve over $40,000. Its steepest point loses about 4.7 cents per extra dollar.",
+      "type": "cosine_taper",
+      "max_credit_usd": 1200.0,
+      "phaseout_start_usd": 40000.0,
+      "phaseout_end_usd": 80000.0,
+      "unit_test_vectors": [
+        {"income_usd": 35000.0, "expected_credit_usd": 1200.0},
+        {"income_usd": 40000.0, "expected_credit_usd": 1200.0},
+        {"income_usd": 60000.0, "expected_credit_usd": 600.0},
+        {"income_usd": 80000.0, "expected_credit_usd": 0.0}
+      ],
+      "expected_cliff_detected": false
+    }
+  ]
+}

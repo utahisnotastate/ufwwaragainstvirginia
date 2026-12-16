@@ -60,3 +60,19 @@ counts, without the files being read, plus two scripts. Each claim was checked a
 
 The second script in the proposal was cut off mid-line and could not have run as delivered.
 
+## Third review, 2026-12-16: the "zero politician" pack
+
+A pack of 13 files followed: two rulemaking petitions, a private "covenant", Connecticut and Kansas files, a
+press kit, JSON specs, a script and tests.
+
+| Item | Finding | Outcome |
+| --- | --- | --- |
+| Virginia petition asking the Department of Taxation to publish its credit formulas and a cliff table | A real, low-cost channel: Va. Code § 2.2-4007 lets any person petition an agency, which must take comment and answer in writing. The citations to § 2.2-4007, § 58.1-203, 23VAC10-11 and the reserved Chapter 30 check out | Adopted as a side proposal in [`proposals/formula-transparency/`](../proposals/formula-transparency/), rewritten: personal contact details removed, the unrelated constitutional citation dropped, the first request limited to individual income tax, and the penalty "safe harbor" turned into an open question because a regulation may not be able to waive a statutory penalty |
+| Formula spec and cliff-detection test | Useful format. The original test only compared the spec's sample points, so it could miss a cliff between them | Adopted: `cliff_check.py` evaluates each formula and scans every dollar, with its own test file |
+| Federal petition to the FTC | A different subject (private-sector fee schedules) aimed at a federal agency. Out of this repository's scope | Not added. It could be filed personally |
+| A private "covenant" said to bind signatories and every beneficiary in all 56 jurisdictions with "zero legislative approval" | A contract binds those who sign it; it cannot create a public dividend or bind people who never agreed. The headline claim is false, and it reuses the income-tested curve already rejected | Rejected |
+| Connecticut and Kansas "drop-in" files | Four one-line section summaries each, built on the covenant and the unverified citations; no bill text | Rejected, for the reason in the first review |
+| Press kit with debate "pivots" | Claims of "math-verified" solvency rest on invented numbers, and the slogans break the editorial standards in CONTRIBUTING.md | Rejected |
+| Script estimating each channel's chance of success and a legislator "adoption cascade" | Every probability and utility weight was typed in by hand; the tests assert the outcomes those numbers were chosen to produce. The trust "solvency" test cannot fail, because its payout rule never lets the balance go below the floor | Rejected |
+| Extra CC0 "credit waiver" | The repository is already CC0 and the README already says "put your own name on it" | Not needed |
+

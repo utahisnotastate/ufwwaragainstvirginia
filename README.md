@@ -112,6 +112,11 @@ Until then, the useful question for a legislator's office is what they would nee
 Fixes to the legacy drafts are still accepted, one issue per pull request, using the notes in
 [`issues/`](issues/).
 
+**A side proposal.** [`proposals/formula-transparency/`](proposals/formula-transparency/) drafts a petition
+asking Virginia's Department of Taxation to publish the formulas it already uses for credits and phase-outs,
+and to flag every income range where an extra dollar costs more than ten cents of credit. A petition needs no
+legislator. It has not been filed or reviewed by a lawyer.
+
 See [CONTRIBUTING.md](CONTRIBUTING.md) for the rules on sources and pull requests.
 
 ## Repository layout
@@ -122,6 +127,7 @@ ROADMAP.md           the plan: a Virginia dividend fund first, then other states
 virginia-dividend/   working draft of the Virginia act, fiscal model, tests, and design notes
 ISSUES.md            cross-cutting problems, suggested pull requests, index of per-jurisdiction notes
 CONTRIBUTING.md      how to submit corrections
+proposals/           side proposals outside the roadmap (formula-transparency petition)
 scripts/             check_repo.py, the consistency checks CI runs on every pull request
 .github/workflows/   CI: the fiscal model's tests and the consistency checks
 legislation/         one Markdown file per jurisdiction

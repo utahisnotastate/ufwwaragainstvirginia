@@ -22,6 +22,9 @@ jobs:
       - name: Fiscal model tests (the bill's rules)
         working-directory: virginia-dividend
         run: python -m unittest test_fiscal_model -v
+      - name: Formula-transparency proposal tests
+        working-directory: proposals/formula-transparency
+        run: python -m unittest test_cliff_check -v && python cliff_check.py
       - name: Repository checker tests
         run: python -m unittest discover -s scripts -p "test_*.py" -v
       - name: Repository consistency checks
