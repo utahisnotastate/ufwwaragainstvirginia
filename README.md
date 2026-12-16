@@ -38,6 +38,11 @@ python fiscal_model.py                      # prints every table in the fiscal a
 python -m unittest test_fiscal_model -v     # 17 checks; standard library only
 ```
 
+Every pull request also runs `python scripts/check_repo.py` in CI. It checks that the repository agrees with
+itself: the published fiscal tables match what the model actually prints, the counts in [ISSUES.md](ISSUES.md)
+match the per-jurisdiction notes, every legacy draft keeps its status banner, and relative links resolve. It
+does not check whether any citation or figure is correct; that still takes a person and a primary source.
+
 ## The legacy package
 
 The first release contained the three-bill package below for 54 jurisdictions. It is kept, with its
@@ -117,6 +122,8 @@ ROADMAP.md           the plan: a Virginia dividend fund first, then other states
 virginia-dividend/   working draft of the Virginia act, fiscal model, tests, and design notes
 ISSUES.md            cross-cutting problems, suggested pull requests, index of per-jurisdiction notes
 CONTRIBUTING.md      how to submit corrections
+scripts/             check_repo.py, the consistency checks CI runs on every pull request
+.github/workflows/   CI: the fiscal model's tests and the consistency checks
 legislation/         one Markdown file per jurisdiction
 issues/              validation notes for each jurisdiction (corrections, open issues, unverified items)
 LICENSE              CC0 1.0 public-domain dedication

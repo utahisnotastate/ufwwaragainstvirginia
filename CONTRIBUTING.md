@@ -22,6 +22,9 @@ Corrections are the point of this repository. A one-line fix with a good source 
   "Open issues" using the same format.
 - **Say what you did not check.** If you changed a section number but did not confirm the enacting-clause
   format, say so.
+- **Run the checks.** `python scripts/check_repo.py` from the repository root (CI runs it too). If you change
+  an input in `virginia-dividend/fiscal_model.py`, paste its new output into `fiscal-model.md`; if you fix an
+  open issue, update the counts in the [ISSUES.md](ISSUES.md) index. The checker fails until both agree.
 - **Disclose AI assistance.** Using a model is welcome. State which one, and confirm that a human opened
   every cited source and read the passage relied on. Models invent section numbers with total confidence.
 
